@@ -109,17 +109,9 @@ h1 { font-size: clamp(2.4rem, 5.6vw, 4.2rem); font-weight: 800; }
 .redes a:hover { color: var(--acento); border-color: var(--acento); transform: translateY(-2px); }
 
 .hero-foto { position: relative; justify-self: center; width: min(400px, 82vw); }
-.marco { position: relative; isolation: isolate; padding: 8px; border-radius: 50%; background: var(--grad); box-shadow: var(--sombra); animation: flota 7s ease-in-out infinite; }
+.marco { padding: 8px; border-radius: 50%; background: var(--grad); box-shadow: var(--sombra); animation: flota 7s ease-in-out infinite; }
 .marco img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 6px solid var(--bg); background: #fff; }
 @keyframes flota { 50% { transform: translateY(-10px); } }
-.red { position: absolute; left: 50%; top: 50%; width: 150%; height: 150%; transform: translate(-50%, -50%); z-index: -1; pointer-events: none; overflow: visible; }
-.red path { fill: none; stroke: var(--acento-2); stroke-width: 1.2; opacity: .4; }
-.red circle { fill: var(--acento); opacity: .85; }
-.red circle.p { animation: pulso 3.4s ease-in-out infinite; }
-.red circle.p:nth-of-type(3n) { animation-delay: -1.1s; }
-.red circle.p:nth-of-type(3n+1) { animation-delay: -2.2s; }
-@keyframes pulso { 50% { opacity: .2; } }
-[data-tema="claro"] .red path { opacity: .5; }
 .chip {
   position: absolute; padding: 10px 16px; border-radius: 14px; font-size: .85rem; color: var(--texto-suave);
   background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
@@ -187,12 +179,6 @@ h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); font-weight: 800; }
 .proyecto:hover { transform: translateY(-5px); border-color: var(--acento); box-shadow: var(--sombra); }
 .proyecto.destacado { grid-column: 1 / -1; border-color: var(--acento); background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--acento) 12%, transparent), transparent 55%), var(--superficie); }
 .proyecto.destacado p:not(.tags) { max-width: 80ch; }
-.captura { width: 100%; height: auto; margin-bottom: 20px; border-radius: 12px; border: 1px solid var(--borde); }
-.esquema { width: 100%; height: auto; margin-bottom: 20px; }
-.esquema rect { fill: color-mix(in srgb, var(--acento-2) 9%, var(--bg)); stroke: var(--borde); stroke-width: 1.2; }
-.esquema rect.fin { stroke: var(--acento); fill: color-mix(in srgb, var(--acento) 12%, var(--bg)); }
-.esquema text { fill: var(--texto); font: 600 12.5px system-ui, -apple-system, "Segoe UI", sans-serif; text-anchor: middle; dominant-baseline: central; }
-.esquema path { fill: none; stroke: var(--acento-2); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .insignia.en-curso { color: #04111a; background: var(--grad); }
 .insignia { align-self: flex-start; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--acento-2); background: color-mix(in srgb, var(--acento-2) 14%, transparent); padding: 4px 12px; border-radius: 999px; margin-bottom: 16px; }
 .proyecto h3 { font-size: 1.28rem; margin-bottom: 12px; }
@@ -245,7 +231,7 @@ h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); font-weight: 800; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .marco, .punto, .red circle.p { animation: none; }
+  .marco, .punto { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 @media print {
